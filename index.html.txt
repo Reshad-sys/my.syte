@@ -1,0 +1,45 @@
+ <html lang="en">
+ <head> (kofiqurasiyalar yazilir) 
+ <meta charset="UTF-8"> (Unicode ve 8-lik kodda) 
+ 
+ <title> saytin adini yazmaq ucun (Glowine.bar)
+ <body> (saytin beden hissesini qurmaq ucundur)
+ <h1> Sözün ölçüləridir (1-6 arası getdikcə tərs mütənasib şəkildə azalır) 
+ <h2>
+ <h3>
+ <h4>
+ <h5>
+ <h6>
+
+ <p> (paraqraf-abzas yazmaq üçündür) 
+ <lorem5> (5 sözdən ibarət cümlə yazır) 
+ <br> (cümləni sətirdən sətirə keçirir) 
+ <p><b> (sözü yaxud cümləni qalınlaşdırır) 
+ <p><strong> (sözü yaxud cümləni qalınlaşdırır) 
+ <p><i> (sözü əymək lazımdır) 
+ <p><b><i> (sözü yaxud cümləni həm qalınlaşdırır, həm də əyir)
+ <p><small> (sözün ölçüsünü balacalaşdırır) 
+ <p><sub> (sözün indeksində rəqəm yazır) 
+ <p><sup> (sözün qüvvəti şəklində yazır) 
+ <p><mark> (fona rəng verir) 
+ <p><del> (sözün üstündən xətt çəkir) 
+ <p><ins> (sözün altından xətt çəkir)
+ 
+ yazılara stil vermək. 
+ <h1 style="color: crimson;" >Glowinebar (yazıya rəng verir) 
+ <p style="color: crimson; font-size: 1rem ;" >Glowinebar (şriftin ölçüsünü dəyişir) - rem, px, pt, %. (1 rem 16 piksel) 
+ <p style="color: crimson; font-size: 1rem; text align (right, left, center" >Glowinebar (mətni sağ, sol, ortada kopyalayır) 
+ ALT+SHİFT+F (mətni nizamlayır) 
+ <p style="color: crimson; font-size: 1rem; text align justify; (mətnin sağ tərəfini düz edir) 
+ <pre> verilən mətni kəsdiyimiz yerdən bölərək aşağı aparır. 
+ <background color> arxa fon rəngi üçündür. 
+ <table> (cədvəl yaratmaq üçün) width (100 % eninə bütün səhifəni doldurur) 
+ css-dən border (cədvəldə sərhədlər qoyur) 
+ 
+
+<form> 
+<label> 
+<input> 
+
+
+AD SOYAD ATA ADI CINS EMAIL DOGUM ILI PASSWORD COMFIRM PASSWORD ELAVE QEYDLER SUBMIT 
